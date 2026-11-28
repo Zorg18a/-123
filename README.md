@@ -52,6 +52,7 @@
 | 37 | **Миф мира**: 6 эпох, пирамида Маслоу, конца нет | ✅ [`docs/37-myth.md`](docs/37-myth.md) |
 | 38 | **География**: 11 регионов, 19 городов, 24 подземелья | ✅ [`docs/38-continents.md`](docs/38-continents.md) |
 | 39 | **Фракции, споры, события, летопись** | ✅ [`docs/39-factions-events.md`](docs/39-factions-events.md) |
+| 40 | **Геймплей: три забега подряд** (человек → слизь) | ✅ [`docs/40-session-demo.md`](docs/40-session-demo.md) |
 | — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_access.py`](tools/sim_access.py), [`tools/sim_startkey.py`](tools/sim_startkey.py), [`tools/sim_undead_races.py`](tools/sim_undead_races.py), [`tools/sim_stealth.py`](tools/sim_stealth.py), [`tools/sim_cities.py`](tools/sim_cities.py), [`tools/sim_world.py`](tools/sim_world.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
