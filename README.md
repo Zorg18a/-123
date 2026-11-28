@@ -45,7 +45,9 @@
 | 30 | **Стартовый ключ расы**: 4 ступени, слепое пятно | ✅ [`docs/30-race-start-key.md`](docs/30-race-start-key.md) |
 | 31 | **Вампир, оборотень, гуль, скелет, слизь** | ✅ [`docs/31-undead-races.md`](docs/31-undead-races.md) |
 | 32 | **Скрытность, мимикрия, шпионаж, саботаж, восстание** | ✅ [`docs/32-covert-ops.md`](docs/32-covert-ops.md) |
-| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_access.py`](tools/sim_access.py), [`tools/sim_startkey.py`](tools/sim_startkey.py), [`tools/sim_undead_races.py`](tools/sim_undead_races.py), [`tools/sim_stealth.py`](tools/sim_stealth.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
+| 33 | **Города**: состав, ворота, подходы | ✅ [`docs/33-cities.md`](docs/33-cities.md) |
+| 34 | **Отыгровки I**: гоблин, слизь, оборотень | ✅ [`docs/34-playthroughs-1.md`](docs/34-playthroughs-1.md) |
+| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_access.py`](tools/sim_access.py), [`tools/sim_startkey.py`](tools/sim_startkey.py), [`tools/sim_undead_races.py`](tools/sim_undead_races.py), [`tools/sim_stealth.py`](tools/sim_stealth.py), [`tools/sim_cities.py`](tools/sim_cities.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
