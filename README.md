@@ -23,7 +23,8 @@
 | 10 | Мета новых забегов | [`docs/10-new-runs.md`](docs/10-new-runs.md) |
 | 10-б | Хард-режим: одна жизнь (опция и эндгейм) | [`docs/10b-hardmode.md`](docs/10b-hardmode.md) |
 | 11 | Баланс и тесты | [`docs/11-balance.md`](docs/11-balance.md) |
-| 12 | Мир: расы, лор, подтипы, отношение | ✅ [`docs/12-races-lore.md`](docs/12-races-lore.md) (начат) |
+| 12 | Мир: расы, лор, подтипы, отношение | ✅ [`docs/12-races-lore.md`](docs/12-races-lore.md) |
+| 12-б | Кровь гнезда (гоблины) и статус семьи (люди) | ✅ [`docs/12b-blood-and-status.md`](docs/12b-blood-and-status.md) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
