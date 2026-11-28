@@ -14,6 +14,7 @@
 | 4-б | Кампания: обучение → регрессии → слепые | [`docs/04b-campaign.md`](docs/04b-campaign.md) |
 | 5 | Пул архетипов (механика) | [`docs/05-race-pool.md`](docs/05-race-pool.md) |
 | 5-б | Входы в забег (регрессия, исекай, ребёнок, призыв) | [`docs/05b-entries.md`](docs/05b-entries.md) |
+| 5-в | Расы (архетипы), душа, хаб, выбор из 3 | [`docs/05c-archetypes.md`](docs/05c-archetypes.md) |
 | 6 | Предок как механика | [`docs/06-ancestor.md`](docs/06-ancestor.md) |
 | 7 | Подчинение, наём, призыв | [`docs/07-subjugation.md`](docs/07-subjugation.md) |
 | 8 | Социум и связи | [`docs/08-social.md`](docs/08-social.md) |
