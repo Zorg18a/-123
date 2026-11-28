@@ -12,6 +12,7 @@
 | 3 | Рост внутри забега | [`docs/03-growth.md`](docs/03-growth.md) |
 | 4 | Конец забега и наследование | [`docs/04-lineage.md`](docs/04-lineage.md) |
 | 5 | Пул архетипов (механика) | [`docs/05-race-pool.md`](docs/05-race-pool.md) |
+| 5-б | Входы в забег (регрессия, исекай, ребёнок, призыв) | [`docs/05b-entries.md`](docs/05b-entries.md) |
 | 6 | Предок как механика | [`docs/06-ancestor.md`](docs/06-ancestor.md) |
 | 7 | Подчинение, наём, призыв | [`docs/07-subjugation.md`](docs/07-subjugation.md) |
 | 8 | Социум и связи | [`docs/08-social.md`](docs/08-social.md) |
