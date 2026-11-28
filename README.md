@@ -27,6 +27,7 @@
 | 12-б | Кровь гнезда (гоблины) и статус семьи (люди) | ✅ [`docs/12b-blood-and-status.md`](docs/12b-blood-and-status.md) |
 | 13 | Уникальные механики наследования у всех 16 рас | ✅ [`docs/13-race-mechanics.md`](docs/13-race-mechanics.md) |
 | 14 | Бесконечное усиление (песочница) + симулятор | ✅ [`docs/14-endless.md`](docs/14-endless.md), [`tools/sim_growth.py`](tools/sim_growth.py) |
+| 15 | Фертильность и профили роста рас + симулятор | ✅ [`docs/15-fertility-growth.md`](docs/15-fertility-growth.md), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
