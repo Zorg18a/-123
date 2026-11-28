@@ -43,7 +43,8 @@
 | 28 | **Гарем без капа**, эволюция, зачарование, договоры | ✅ [`docs/28-harem-evolution.md`](docs/28-harem-evolution.md) |
 | 29 | **Матрица взаимодействий**: 4 замка, 24 действия | ✅ [`docs/29-access-matrix.md`](docs/29-access-matrix.md) |
 | 30 | **Стартовый ключ расы**: 4 ступени, слепое пятно | ✅ [`docs/30-race-start-key.md`](docs/30-race-start-key.md) |
-| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_access.py`](tools/sim_access.py), [`tools/sim_startkey.py`](tools/sim_startkey.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
+| 31 | **Вампир, оборотень, гуль, скелет, слизь** | ✅ [`docs/31-undead-races.md`](docs/31-undead-races.md) |
+| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_access.py`](tools/sim_access.py), [`tools/sim_startkey.py`](tools/sim_startkey.py), [`tools/sim_undead_races.py`](tools/sim_undead_races.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
