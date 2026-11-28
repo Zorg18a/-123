@@ -25,6 +25,7 @@
 | 11 | Баланс и тесты | [`docs/11-balance.md`](docs/11-balance.md) |
 | 12 | Мир: расы, лор, подтипы, отношение | ✅ [`docs/12-races-lore.md`](docs/12-races-lore.md) |
 | 12-б | Кровь гнезда (гоблины) и статус семьи (люди) | ✅ [`docs/12b-blood-and-status.md`](docs/12b-blood-and-status.md) |
+| 13 | Уникальные механики наследования у всех 16 рас | ✅ [`docs/13-race-mechanics.md`](docs/13-race-mechanics.md) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
