@@ -17,7 +17,7 @@
 | 5-в | Расы (архетипы), душа, хаб, выбор из 3 | [`docs/05c-archetypes.md`](docs/05c-archetypes.md) |
 | 6 | Предок как механика | [`docs/06-ancestor.md`](docs/06-ancestor.md) |
 | 7 | Подчинение, наём, призыв | [`docs/07-subjugation.md`](docs/07-subjugation.md) |
-| 8 | Социум и связи | [`docs/08-social.md`](docs/08-social.md) |
+| 8 | Социум и связи | [`docs/08-social.md`](docs/08-social.md), [`docs/27-social-life.md`](docs/27-social-life.md) |
 | 9 | Случайность | [`docs/09-random.md`](docs/09-random.md) |
 | 9-б | Находки: применить сейчас или нести | [`docs/09b-finds.md`](docs/09b-finds.md) |
 | 10 | Мета новых забегов | [`docs/10-new-runs.md`](docs/10-new-runs.md) |
@@ -39,7 +39,8 @@
 | 24 | Опросник жизни: 10 этапов до первого забега | ✅ [`docs/24-lifepath.md`](docs/24-lifepath.md) |
 | 25 | Душа с нуля, политеизм, постоянные баффы | ✅ [`docs/25-pantheon-boost.md`](docs/25-pantheon-boost.md) |
 | 26 | **Разрыв**: мета, которая ломает баланс | ✅ [`docs/26-break.md`](docs/26-break.md) |
-| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
+| 27 | **Соцжизнь**: связи, хаб, диалоги, гарем, Двор | ✅ [`docs/27-social-life.md`](docs/27-social-life.md) |
+| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
