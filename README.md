@@ -11,6 +11,7 @@
 | 2 | Единая единица Q | [`docs/02-unit.md`](docs/02-unit.md) |
 | 3 | Рост внутри забега | [`docs/03-growth.md`](docs/03-growth.md) |
 | 4 | Конец забега и наследование | [`docs/04-lineage.md`](docs/04-lineage.md) |
+| 4-б | Кампания: обучение → регрессии → слепые | [`docs/04b-campaign.md`](docs/04b-campaign.md) |
 | 5 | Пул архетипов (механика) | [`docs/05-race-pool.md`](docs/05-race-pool.md) |
 | 5-б | Входы в забег (регрессия, исекай, ребёнок, призыв) | [`docs/05b-entries.md`](docs/05b-entries.md) |
 | 6 | Предок как механика | [`docs/06-ancestor.md`](docs/06-ancestor.md) |
