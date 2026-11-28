@@ -32,6 +32,7 @@
 | 17 | Драконы и дракониты | ✅ [`docs/17-dragons.md`](docs/17-dragons.md) |
 | 18 | Призыв, приручение, подчинение, существа | ✅ [`docs/18-summoning.md`](docs/18-summoning.md) |
 | 19 | Ремесло: предметы, книги, эликсиры, усиление себя | ✅ [`docs/19-crafting.md`](docs/19-crafting.md) |
+| 20 | **Синергия + аудит чисел** (свод) | ✅ [`docs/20-synergy.md`](docs/20-synergy.md), [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
