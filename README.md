@@ -18,6 +18,7 @@
 | 7 | Подчинение, наём, призыв | [`docs/07-subjugation.md`](docs/07-subjugation.md) |
 | 8 | Социум и связи | [`docs/08-social.md`](docs/08-social.md) |
 | 9 | Случайность | [`docs/09-random.md`](docs/09-random.md) |
+| 9-б | Находки: применить сейчас или нести | [`docs/09b-finds.md`](docs/09b-finds.md) |
 | 10 | Мета новых забегов | [`docs/10-new-runs.md`](docs/10-new-runs.md) |
 | 10-б | Хард-режим: одна жизнь (опция и эндгейм) | [`docs/10b-hardmode.md`](docs/10b-hardmode.md) |
 | 11 | Баланс и тесты | [`docs/11-balance.md`](docs/11-balance.md) |
