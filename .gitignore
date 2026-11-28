@@ -1,3 +1,6 @@
 # scratch
 *.tmp
 .DS_Store
+
+# собранные архивы
+*.zip
