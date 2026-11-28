@@ -32,7 +32,11 @@
 | 17 | Драконы и дракониты | ✅ [`docs/17-dragons.md`](docs/17-dragons.md) |
 | 18 | Призыв, приручение, подчинение, существа | ✅ [`docs/18-summoning.md`](docs/18-summoning.md) |
 | 19 | Ремесло: предметы, книги, эликсиры, усиление себя | ✅ [`docs/19-crafting.md`](docs/19-crafting.md) |
-| 20 | **Синергия + аудит чисел** (свод) | ✅ [`docs/20-synergy.md`](docs/20-synergy.md), [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py) |
+| 20 | **Синергия + аудит чисел** (свод) | ✅ [`docs/20-synergy.md`](docs/20-synergy.md) |
+| 21 | Мир: три континента как три сложности | ✅ [`docs/21-world.md`](docs/21-world.md) |
+| 22 | Предыстория: кем ты был в реальном мире | ✅ [`docs/22-backstory.md`](docs/22-backstory.md) |
+| 23 | Боги: мета-прокачка от поступков, злой путь | ✅ [`docs/23-gods.md`](docs/23-gods.md) |
+| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
