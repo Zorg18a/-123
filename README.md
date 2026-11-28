@@ -37,8 +37,9 @@
 | 22 | Предыстория: кем ты был в реальном мире | ✅ [`docs/22-backstory.md`](docs/22-backstory.md) |
 | 23 | Боги: мета-прокачка от поступков, злой путь | ✅ [`docs/23-gods.md`](docs/23-gods.md) |
 | 24 | Опросник жизни: 10 этапов до первого забега | ✅ [`docs/24-lifepath.md`](docs/24-lifepath.md) |
-| 25 | Душа с нуля, романтика с богом, постоянные баффы | ✅ [`docs/25-pantheon-boost.md`](docs/25-pantheon-boost.md) |
-| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
+| 25 | Душа с нуля, политеизм, постоянные баффы | ✅ [`docs/25-pantheon-boost.md`](docs/25-pantheon-boost.md) |
+| 26 | **Разрыв**: мета, которая ломает баланс | ✅ [`docs/26-break.md`](docs/26-break.md) |
+| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
