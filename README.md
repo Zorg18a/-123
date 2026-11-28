@@ -40,7 +40,8 @@
 | 25 | Душа с нуля, политеизм, постоянные баффы | ✅ [`docs/25-pantheon-boost.md`](docs/25-pantheon-boost.md) |
 | 26 | **Разрыв**: мета, которая ломает баланс | ✅ [`docs/26-break.md`](docs/26-break.md) |
 | 27 | **Соцжизнь**: связи, хаб, диалоги, гарем, Двор | ✅ [`docs/27-social-life.md`](docs/27-social-life.md) |
-| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
+| 28 | **Гарем без капа**, эволюция, зачарование, договоры | ✅ [`docs/28-harem-evolution.md`](docs/28-harem-evolution.md) |
+| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
