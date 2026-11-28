@@ -28,6 +28,8 @@
 | 13 | Уникальные механики наследования у всех 16 рас | ✅ [`docs/13-race-mechanics.md`](docs/13-race-mechanics.md) |
 | 14 | Бесконечное усиление (песочница) + симулятор | ✅ [`docs/14-endless.md`](docs/14-endless.md), [`tools/sim_growth.py`](tools/sim_growth.py) |
 | 15 | Фертильность и профили роста рас + симулятор | ✅ [`docs/15-fertility-growth.md`](docs/15-fertility-growth.md), [`tools/sim_races.py`](tools/sim_races.py) |
+| 16 | Профессии: посвящение жизни, тиры, капстоуны | ✅ [`docs/16-craft-paths.md`](docs/16-craft-paths.md) |
+| 17 | Драконы и дракониты | ✅ [`docs/17-dragons.md`](docs/17-dragons.md) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
