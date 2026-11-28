@@ -48,6 +48,7 @@
 | 33 | **Города**: состав, ворота, подходы | ✅ [`docs/33-cities.md`](docs/33-cities.md) |
 | 34 | **Отыгровки I**: гоблин, слизь, оборотень | ✅ [`docs/34-playthroughs-1.md`](docs/34-playthroughs-1.md) |
 | 35 | **Отыгровки II**: скелет, вампир, человек, полурослик | ✅ [`docs/35-playthroughs-2.md`](docs/35-playthroughs-2.md) |
+| 36 | **Отыгровки III**: дварф, эльф, тролль, метис | ✅ [`docs/36-playthroughs-3.md`](docs/36-playthroughs-3.md) |
 | — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_access.py`](tools/sim_access.py), [`tools/sim_startkey.py`](tools/sim_startkey.py), [`tools/sim_undead_races.py`](tools/sim_undead_races.py), [`tools/sim_stealth.py`](tools/sim_stealth.py), [`tools/sim_cities.py`](tools/sim_cities.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
