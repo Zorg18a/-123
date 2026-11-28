@@ -41,7 +41,8 @@
 | 26 | **Разрыв**: мета, которая ломает баланс | ✅ [`docs/26-break.md`](docs/26-break.md) |
 | 27 | **Соцжизнь**: связи, хаб, диалоги, гарем, Двор | ✅ [`docs/27-social-life.md`](docs/27-social-life.md) |
 | 28 | **Гарем без капа**, эволюция, зачарование, договоры | ✅ [`docs/28-harem-evolution.md`](docs/28-harem-evolution.md) |
-| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
+| 29 | **Матрица взаимодействий**: 4 замка, 24 действия | ✅ [`docs/29-access-matrix.md`](docs/29-access-matrix.md) |
+| — | Симуляторы | [`tools/sim_econ.py`](tools/sim_econ.py), [`tools/sim_synergy.py`](tools/sim_synergy.py), [`tools/sim_faith.py`](tools/sim_faith.py), [`tools/sim_lifepath.py`](tools/sim_lifepath.py), [`tools/sim_pantheon.py`](tools/sim_pantheon.py), [`tools/sim_break.py`](tools/sim_break.py), [`tools/sim_relations.py`](tools/sim_relations.py), [`tools/sim_harem.py`](tools/sim_harem.py), [`tools/sim_access.py`](tools/sim_access.py), [`tools/sim_growth.py`](tools/sim_growth.py), [`tools/sim_races.py`](tools/sim_races.py) |
 | 13 | Контент забегов | ⛔ позже |
 | 14 | Прототип | ⛔ позже |
 
